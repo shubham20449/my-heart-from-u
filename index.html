@@ -1,0 +1,397 @@
+<!-- Premium Romantic 3D Surprise Website -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Love ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts (premium + romantic) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Pacifico&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div id="particle-layer" aria-hidden="true"></div>
+  <div id="heart-mouse-trail" aria-hidden="true"></div>
+
+  <!-- Top quick actions -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-text">Love Cinematic</span>
+    </div>
+
+    <nav class="quick-actions" aria-label="Quick actions">
+      <button class="btn btn-glow" data-action="openHeart">💖 Open My Heart</button>
+      <button class="btn btn-glow" data-action="letter">🌹 Read My Letter</button>
+      <button class="btn btn-glow" data-action="gallery">📸 Our Memories</button>
+      <button class="btn btn-glow" data-action="reasons">❤️ Why I Love You</button>
+      <button class="btn btn-glow" data-action="surprise">🎁 Special Surprise</button>
+      <button class="btn btn-glow" data-action="music">🎵 Play Music</button>
+      <button class="btn btn-glow" data-action="final">✨ Final Surprise</button>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main class="app" data-page>
+    <!-- HERO / LANDING -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="kicker">A luxury love experience</div>
+
+        <h1 class="hero-title" aria-label="Hey My Love">
+          <span class="hero-title-line">Hey My Love ❤️</span>
+        </h1>
+
+        <p class="hero-sub">I made something special just for you...</p>
+
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-ripple" id="openHeartBtn">
+            <span class="btn-text">Open My Heart 💖</span>
+            <span class="btn-icon" aria-hidden="true">✦</span>
+          </button>
+
+          <div class="hero-music" id="musicPanel" hidden>
+            <div class="music-label">Romantic music</div>
+            <button class="btn btn-music btn-ripple" id="musicToggle" type="button">▶ Play</button>
+          </div>
+        </div>
+
+        <div class="hero-hint">
+          <span class="scroll-dot" aria-hidden="true"></span>
+          <span>Scroll for the magic ✨</span>
+        </div>
+      </div>
+
+      <div class="hero-floor" aria-hidden="true"></div>
+    </section>
+
+    <!-- Surprise Sequence Anchor -->
+    <section class="surprise" id="surprise">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="tag">Surprise sequence</div>
+          <h2 class="h2">Magical moment loading...</h2>
+          <p class="muted">Tap “Open My Heart 💖” to begin.</p>
+        </div>
+
+        <div class="surprise-stage" data-reveal>
+          <div class="stage-glass">
+            <div class="stage-row">
+              <div class="stage-badge">1</div>
+              <div>
+                <h3 class="h3">Hearts explode</h3>
+                <p class="muted">A beautiful shower of love.</p>
+              </div>
+            </div>
+            <div class="stage-row">
+              <div class="stage-badge">2</div>
+              <div>
+                <h3 class="h3">Music starts</h3>
+                <p class="muted">With play/pause control.</p>
+              </div>
+            </div>
+            <div class="stage-row">
+              <div class="stage-badge">3</div>
+              <div>
+                <h3 class="h3">Messages appear</h3>
+                <p class="muted">Cute notes floating in air.</p>
+              </div>
+            </div>
+            <div class="stage-row">
+              <div class="stage-badge">4</div>
+              <div>
+                <h3 class="h3">Sparkles fill the screen</h3>
+                <p class="muted">Neon glitter magic.</p>
+              </div>
+            </div>
+            <div class="stage-row">
+              <div class="stage-badge">5</div>
+              <div>
+                <h3 class="h3">Cinematic transition</h3>
+                <p class="muted">Smooth page flow into the love story.</p>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="mini-controls">
+              <button class="btn btn-secondary btn-ripple" id="startSurpriseBtn">🎁 Special Surprise</button>
+              <button class="btn btn-secondary btn-ripple" id="toggleSparklesBtn">✨ Sparkles On/Off</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section class="section" id="letter">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="tag">Love letter</div>
+          <h2 class="h2">A note from my heart</h2>
+          <p class="muted">Glassy, glowing, and typed just for you.</p>
+        </div>
+
+        <div class="letter-grid" data-reveal>
+          <div class="letter-card" id="letterCard">
+            <div class="letter-top">
+              <div class="seal" aria-hidden="true">❦</div>
+              <div>
+                <div class="letter-title">My Dear Love</div>
+                <div class="letter-subtitle">Forever Yours</div>
+              </div>
+            </div>
+
+            <pre class="letter-body" id="letterText" aria-label="Love letter text"></pre>
+            <div class="typing-cursor" aria-hidden="true">|</div>
+          </div>
+
+          <div class="letter-side" aria-hidden="true">
+            <div class="side-card">
+              <div class="side-icon">💌</div>
+              <div class="side-text">
+                <div class="side-title">Scroll reveal</div>
+                <div class="muted">Each section arrives like a promise.</div>
+              </div>
+            </div>
+            <div class="side-card">
+              <div class="side-icon">🌙</div>
+              <div class="side-text">
+                <div class="side-title">Cinematic glow</div>
+                <div class="muted">Soft lighting + glass reflections.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-actions" data-reveal>
+          <button class="btn btn-primary btn-ripple" id="replayLetterBtn">🌹 Read Again</button>
+          <button class="btn btn-secondary btn-ripple" id="jumpGalleryBtn">📸 Our Memories</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMORY GALLERY -->
+    <section class="section" id="gallery">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="tag">Memory gallery</div>
+          <h2 class="h2">Our cinematic moments</h2>
+          <p class="muted">Hover for 3D tilt, glow, and floating magic.</p>
+        </div>
+
+        <div class="gallery" aria-label="Memory gallery">
+          <!-- Replace these placeholder images with your photos -->
+          <figure class="gallery-card" data-tilt>
+            <img src="https://images.unsplash.com/photo-1520975869019-4b2b1a1ad3c0?auto=format&fit=crop&w=1200&q=80" alt="Memory 1" />
+            <figcaption>Replace image 1</figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-tilt>
+            <img src="https://images.unsplash.com/photo-1529634806980-85c69bcb9d1c?auto=format&fit=crop&w=1200&q=80" alt="Memory 2" />
+            <figcaption>Replace image 2</figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-tilt>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1200&q=80" alt="Memory 3" />
+            <figcaption>Replace image 3</figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-tilt>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1200&q=80" alt="Memory 4" />
+            <figcaption>Replace image 4</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- REASONS -->
+    <section class="section" id="reasons">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="tag">Reasons I love you</div>
+          <h2 class="h2">Because you’re everything</h2>
+          <p class="muted">Cards animate when visible ✨</p>
+        </div>
+
+        <div class="cards-grid" id="reasonsGrid" aria-label="Reasons">
+          <article class="love-card" data-reveal>
+            <div class="love-emoji">❤️</div>
+            <h3>Your smile</h3>
+            <p class="muted">It brightens my whole world.</p>
+          </article>
+          <article class="love-card" data-reveal>
+            <div class="love-emoji">❤️</div>
+            <h3>Your kindness</h3>
+            <p class="muted">Softness that heals everything.</p>
+          </article>
+          <article class="love-card" data-reveal>
+            <div class="love-emoji">❤️</div>
+            <h3>Your cute voice</h3>
+            <p class="muted">My favorite sound every day.</p>
+          </article>
+          <article class="love-card" data-reveal>
+            <div class="love-emoji">❤️</div>
+            <h3>Your care</h3>
+            <p class="muted">You make me feel safe.</p>
+          </article>
+          <article class="love-card" data-reveal>
+            <div class="love-emoji">❤️</div>
+            <h3>Your laughter</h3>
+            <p class="muted">It’s like music for my soul.</p>
+          </article>
+          <article class="love-card" data-reveal>
+            <div class="love-emoji">❤️</div>
+            <h3>Your eyes</h3>
+            <p class="muted">They tell me “stay”.</p>
+          </article>
+          <article class="love-card" data-reveal>
+            <div class="love-emoji">❤️</div>
+            <h3>Everything about you</h3>
+            <p class="muted">You’re my forever.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOVE COUNTER -->
+    <section class="section" id="counter">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="tag">Love counter</div>
+          <h2 class="h2">We have shared...</h2>
+          <p class="muted">Animated time together (set your date in JS).</p>
+        </div>
+
+        <div class="counter" data-reveal>
+          <div class="counter-item">
+            <div class="num" id="days">00</div>
+            <div class="label">Days</div>
+          </div>
+          <div class="counter-item">
+            <div class="num" id="hours">00</div>
+            <div class="label">Hours</div>
+          </div>
+          <div class="counter-item">
+            <div class="num" id="minutes">00</div>
+            <div class="label">Minutes</div>
+          </div>
+          <div class="counter-item">
+            <div class="num" id="seconds">00</div>
+            <div class="label">Seconds</div>
+          </div>
+        </div>
+
+        <div class="counter-note muted" data-reveal>Made with 💖 and cinematic glow.</div>
+      </div>
+    </section>
+
+    <!-- HEART CATCH GAME -->
+    <section class="section" id="game">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="tag">Heart Catch</div>
+          <h2 class="h2">Catch my love</h2>
+          <p class="muted">Click falling hearts to collect points.</p>
+        </div>
+
+        <div class="game-grid" data-reveal>
+          <div class="game-ui">
+            <div class="game-top">
+              <div class="pill">Score: <span id="score">0</span></div>
+              <div class="pill">Target: <span id="target">25</span></div>
+            </div>
+
+            <div class="game-area" id="gameArea" aria-label="Heart catch game"></div>
+
+            <div class="game-bottom">
+              <button class="btn btn-secondary btn-ripple" id="startGameBtn">▶ Start Game</button>
+              <button class="btn btn-secondary btn-ripple" id="resetGameBtn">↻ Reset</button>
+            </div>
+          </div>
+
+          <div class="game-message" id="gameMessage" role="status" aria-live="polite">
+            <div class="game-msg-card">
+              <div class="game-msg-title">Ready?</div>
+              <p class="muted">Press Start. Collect enough hearts to unlock the biggest surprise.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section class="section final" id="final">
+      <div class="section-wrap">
+        <div class="section-head" data-reveal>
+          <div class="tag">Final surprise</div>
+          <h2 class="h2">The last cinematic moment</h2>
+          <p class="muted">Buttons trigger confetti, hearts, and glow.</p>
+        </div>
+
+        <div class="final-stage" data-reveal>
+          <div class="final-hero-glass">
+            <div class="final-cinematic" aria-label="I love you animation">
+              <div class="i-love-you" id="iloveyou" aria-hidden="true"></div>
+            </div>
+
+            <div class="final-question" id="finalQuestion" hidden>
+              <div class="question-text">Will You Stay With Me Forever?</div>
+              <div class="final-buttons">
+                <button class="btn btn-primary btn-ripple" id="yesBtn">💖 YES</button>
+                <button class="btn btn-primary btn-ripple" id="ofcourseBtn">🙈 OF COURSE YES</button>
+              </div>
+            </div>
+
+            <div class="final-success" id="finalSuccess" hidden>
+              <div class="success-emoji">❤️</div>
+              <div class="success-text">You Just Made Me The Happiest Person ❤️</div>
+              <div class="muted">Forever begins now.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="final-tools muted" data-reveal>Tip: If you want, press “✨ Final Surprise” in the header.</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>Made with glass • glow • love</span>
+        <span>© <span id="year"></span></span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Overlays -->
+  <div id="confetti" aria-hidden="true"></div>
+  <div id="fireworks" aria-hidden="true"></div>
+  <div id="sparkle-overlay" aria-hidden="true"></div>
+  <div id="heart-explosion-layer" aria-hidden="true"></div>
+
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="assets/media/music/romantic.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Optional: create this file to enable music (replace with your own mp3) -->
+  <!-- assets/media/music/romantic.mp3 -->
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/surprise.js"></script>
+  <script src="assets/js/tilt.js"></script>
+</body>
+</html>
+
